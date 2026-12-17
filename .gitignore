@@ -1,0 +1,14 @@
+build/
+out/
+.vs/
+.vscode/
+.idea/
+CMakeUserPresets.json
+*.user
+.superpowers/
+cmake-build-*/
+build-*/
+*.suo
+*.log
+.DS_Store
+Thumbs.db
